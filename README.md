@@ -1,18 +1,42 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-8d59dc4de5201274e310e4c54b9627a8934c3b88527886e3b421487c677d23eb.svg)](https://classroom.github.com/a/lw6kW8D0)
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-c66648af7eb3fe8bc4f294546bfd86ef473780cde1dea487d3c4ff354943c9ae.svg)](https://classroom.github.com/online_ide?assignment_repo_id=10640535&assignment_repo_type=AssignmentRepo)
-# Ojemba Assessment Spring 2023
+# Alight Coding Assessment
 
-Welcome to the Ojemba Assessment 😊
+Welcome to the Alight coding assessment 😊
 
-In the next 3 hours, we want you to take on a challenge. This challenge will be 100% Javascript. Please use the link we provided to access the repo.
+This assessment is written in JavaScript. Follow the steps below to install it on your computer and run the tests.
 
-## Prerequesites
+## Install and run locally
 
-You need to have installed a Node.js instance (version 14 or higher). Try `node --version` in your terminal to check the version of your Node.js installation. You can install Node.js from
-[nodejs.org/en/download](https://nodejs.org/en/download).
+1. Install Git and Node.js (version 14 or higher) on your computer:
+   - [Download Node.js](https://nodejs.org/en/download)
+   - [Download Git](https://git-scm.com/downloads)
+2. Open a terminal (PowerShell on Windows, or Terminal on macOS/Linux) and verify the installations:
 
-After having cloned the repository onto your machine, please run the following command in the terminal:
-`npm install`. This command will install every dependency your repository needs. After this, you are ready to start coding!
+   ```sh
+   node --version
+   npm --version
+   git --version
+   ```
+
+3. Clone the assignment repository and move into its folder:
+
+   ```sh
+   git clone https://github.com/Codding-School-mahama-1/coding-assignment.git
+   cd coding-assignment
+   ```
+
+4. Install the project dependencies:
+
+   ```sh
+   npm install
+   ```
+
+5. Run the tests:
+
+   ```sh
+   npm test
+   ```
+
+You can now open the `coding-assignment` folder in your preferred code editor and start working. To rerun tests automatically whenever files change, use `npm run test:watch`.
 
 ### Structure of the challenge
 
